@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Thread Descarga</string>
+    <string name="tv_body">Para realizar la descarga del archivo, presione en el boton de la parte inferior y espere a que descargue al 100%</string>
+    <string name="Btn_descargar">Descargar archivo</string>
+    <string name="btn_siguiente">Siguiente</string>
+    <string name="hola">Hola</string>
+</resources>
